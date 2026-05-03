@@ -1,0 +1,60 @@
+:root{
+    --main-color :rgb(255, 48, 91);
+    --bg-color : #151515;
+    --p-color :#c1c1c1;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+    height: 200vh;
+    background-color: var(--bg-color);
+}
+section {
+    padding-block: 50px;
+}
+.container {
+    width: 90%;
+    margin: auto;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-family: "Exo 2", sans-serif;
+}
+p{
+    color: var(--p-color);
+}
+.container .title {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+.container .title h2 {
+    font-size: 35px;
+    color: white;
+}
+.container .title .lines {
+    width: 300px;
+    margin: auto;
+}
+.container .title .lines span {
+    width: 100px;
+    height: 2px;
+    background-color: var(--main-color);
+    margin: auto;
+    color: #131418;
+    display: block;
+    margin-block: 10px;
+}
+.container .title .lines span:nth-last-of-type(2) {
+    margin-block: 10px;
+    width: 70%;
+}

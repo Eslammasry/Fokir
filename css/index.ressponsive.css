@@ -1,0 +1,209 @@
+@media (max-width: 1300px) {
+                      /*   Navbar   */
+    nav .container {
+        padding: 3px;
+    }
+    .container .logo {
+        width: 60px;
+    }
+    nav .container .links .fokiar {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        width: 50px;
+        height: 40px;
+        background-color: #333;
+        
+        border: solid 2px var(--main-color);
+        border-radius: 5px;
+        flex-direction: column;
+    }
+    nav .container .links .fokiar span {
+        background-color: var(--main-color);
+        display: block;
+        width: 60%;
+        height: 1px;
+    }
+    nav .container .links ul {
+        position: fixed;
+        top: 70px;
+        border-radius: 10px;
+        left: 50%;
+        background-color: #333;
+        transform: translate(-50%, 10%);
+        flex-direction: column;
+        text-align: center;
+        width: 90%;
+        overflow: hidden;
+        height: 0;
+        transition-duration: 1s;
+    } 
+    nav .container .links .fokiar:focus+ul{
+        height: 250px;
+    }
+    nav .container .links ul li {
+        margin-block: 10px;
+        font-size: 18px;
+    }
+    nav .container .links ul li:hover::after,
+    nav .container .links ul li.active::after{
+    width: 15%;
+    }
+
+                      /*  Header  */
+    header .content h4 {
+        font-size: 25px;
+    }
+    header .content h1 {
+        font-size: 40px;
+        margin: 15px 0;
+        color: var(--main-color);
+    }
+    header .content p {
+        font-size: 15px;
+    }
+
+                      /*  About  */
+    #About .container {
+        flex-wrap: wrap;
+    }
+    #About .container .part1 {
+        flex-basis: 100%;
+    }
+    #About .container .part2 {
+        flex-basis: 100%;
+    }
+    .container .part1 .frame {
+        width: 280px;
+    }
+    #About .container .part2 .info .col {
+        flex-basis: 100%;
+    }
+    #About .container .part2 .button {
+        margin-block: 20px;
+    }
+    
+    /*   Services   */
+    
+    .container .title{
+        margin-top: 20px;
+    }
+    #Services .content .card {
+        flex-basis: 100%;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    #portflio .container .content .card {
+        width:  100% ;
+    }
+}
+
+@media (min-width : 371px) and (max-width : 1300px) {
+
+    header .content h4 {
+        font-size: 30px;
+    }
+
+    header .content h1 {
+        font-size: 60px;
+        margin: 15px 0;
+        color: var(--main-color);
+    }
+
+    header .content p {
+        font-size: 20px;
+    }
+    #Services .content .card {
+        flex-basis: 75%;
+        margin:  10px auto;
+    }
+    #portflio .container .content .card {
+        width:  80% ;
+        margin: auto;
+    }
+}
+
+@media (min-width : 577px) and (max-width : 1300px) {
+
+    header .content h4 {
+        font-size: 30px;
+    }
+
+    header .content h1 {
+        font-size: 65px;
+        margin: 15px 0;
+        color: var(--main-color);
+    }
+
+    header .content p {
+        font-size: 20px;
+    }
+
+    #About .container .part2 .info .col {
+        flex-basis: 50%;
+    }
+    #Services .content .card {
+        flex-basis: 50%;
+    }
+    #portflio .container .content .card {
+        width:  50% ;
+        margin: auto;
+    }
+}
+
+@media (min-width : 769px) and (max-width : 1300px) {
+
+    header .content h4 {
+        font-size: 30px;
+    }
+
+    header .content h1 {
+        font-size: 70px;
+        margin: 15px 0;
+        color: var(--main-color);
+    }
+
+    header .content p {
+        font-size: 20px;
+    }
+
+    #About .container .part2,
+    #About .container .part1 {
+        flex-basis: 50%;
+    }
+
+    #About .container .part2 .item>* {
+        display: flex;
+        font-size: 10px;
+
+    }
+    #portflio .container .content .card {
+        width:  40% ;
+        margin: auto;
+    }
+}
+
+@media (min-width : 993px) and (max-width : 1300px) {
+    header .content h4 {
+        font-size: 30px;
+    }
+
+    header .content h1 {
+        font-size: 70px;
+        margin: 15px 0;
+        color: var(--main-color);
+    }
+
+    header .content p {
+        font-size: 20px;
+    }
+    #Services .content .card {
+        flex-basis: 25%;
+    }
+    #portflio .container .content .card {
+        width:  calc(100% / 3) ;
+    }
+}
+
+@media (min-width : 1181px) and (max-width : 1300px) {}
